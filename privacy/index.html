@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Notice — Everlete</title>
+<meta name="description" content="How the Everlete invited beta handles your training data.">
+<style>
+  :root {
+    --ground: #ffffff;
+    --raised: #f4f7f9;
+    --edge: #dbe3e8;
+    --text: #10222f;
+    --muted: #4d6373;
+    --accent: #1f7d5f;
+    --accent-soft: #e8f5f0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ground: #06172B;
+      --raised: #0d2237;
+      --edge: #22415c;
+      --text: #e6eef5;
+      --muted: #9db2c4;
+      --accent: #55D6A7;
+      --accent-soft: #102f2a;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--text);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
+  header { border-bottom: 1px solid var(--edge); padding-bottom: 1.5rem; margin-bottom: 2rem; }
+  .brand {
+    display: inline-block; font-weight: 700; letter-spacing: .14em;
+    text-transform: uppercase; font-size: .78rem; color: var(--accent);
+    text-decoration: none;
+  }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: .8rem 0 .4rem; letter-spacing: -.01em; }
+  .effective { color: var(--muted); font-size: .95rem; margin: 0; }
+  h2 {
+    font-size: 1.12rem; margin: 2.4rem 0 .6rem; letter-spacing: -.005em;
+    padding-top: .2rem;
+  }
+  p, li { color: var(--text); }
+  ul { padding-left: 1.15rem; }
+  li { margin: .35rem 0; }
+  a { color: var(--accent); }
+  .callout {
+    background: var(--accent-soft); border-left: 3px solid var(--accent);
+    padding: .9rem 1.1rem; border-radius: 0 6px 6px 0; margin: 1.5rem 0;
+  }
+  .callout p { margin: 0; }
+  footer {
+    margin-top: 3.5rem; padding-top: 1.5rem; border-top: 1px solid var(--edge);
+    color: var(--muted); font-size: .92rem;
+  }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="/">Everlete</a>
+  <h1>Privacy Notice — Invited Beta</h1>
+  <p class="effective">Effective 15 August 2026</p>
+</header>
+
+<p>Everlete is an invited-beta workout planner and logger operated by Eivind
+Staalesen in Norway.</p>
+
+<div class="callout">
+  <p>Everlete is a training tool, not a medical service. It does not diagnose
+  injury or illness, verify recovery, or replace qualified care.</p>
+</div>
+
+<h2>Information Everlete uses</h2>
+<p>Everlete may process the information you choose to provide while using the beta:</p>
+<ul>
+  <li>account details such as your name, email address, user ID, and sign-in provider;</li>
+  <li>training setup such as goals, experience, schedule, equipment, locations,
+      preferred activities, and exercise preferences or exclusions;</li>
+  <li>generated and user-created plans, workouts, templates, notes, completed sets,
+      repetitions, resistance, duration, distance, effort, and correction history;</li>
+  <li>optional measurements, recovery, soreness, pain, symptom, and safety reports;</li>
+  <li>the bounded setup information, your optional short goal note, and candidate
+      exercise identifiers sent when you explicitly request the Premium AI
+      plan-review feature; and</li>
+  <li>technical account, backup revision, AI request, and authentication records
+      needed to operate and protect the beta.</li>
+</ul>
+<p>Everlete does not use this information for advertising or cross-app tracking.
+The beta does not integrate with HealthKit and does not automatically read health
+or wearable data.</p>
+
+<h2>Where information is stored</h2>
+<p>Your iPhone holds the working copy of your training data in Everlete's private
+app storage. If you create or sign in to an account, Supabase hosts your account
+and one account-owned backup snapshot. The app uses account-scoped access rules
+and revision checks so one signed-in account cannot read another account's backup
+through the normal client.</p>
+
+<h2>How information is used</h2>
+<p>Everlete uses the information to:</p>
+<ul>
+  <li>create, adapt, explain, and log workouts and training plans;</li>
+  <li>apply preferences, equipment limits, recovery information, and safety holds;</li>
+  <li>save, restore, export, and delete your account-owned training data;</li>
+  <li>authenticate your account and operate Sign in with Apple when selected;</li>
+  <li>provide a bounded AI interpretation only when you explicitly request it; and</li>
+  <li>maintain security, reliability, request limits, and troubleshooting evidence.</li>
+</ul>
+
+<h2>Service providers</h2>
+<ul>
+  <li><strong>Supabase</strong> provides authentication, the account-owned cloud
+      backup, database services, and server functions.</li>
+  <li><strong>Apple</strong> provides Sign in with Apple and TestFlight
+      distribution when you use those services.</li>
+  <li><strong>OpenAI</strong> receives a minimized structured request only when you
+      explicitly request Premium AI plan interpretation. That request contains your
+      ranked training goals, your optional goal note of up to 200 characters, the
+      allowed focus categories, and a list of candidate exercise names and
+      identifiers. It also carries a pseudonymous account identifier, derived by
+      one-way hashing, that OpenAI uses for abuse prevention. Everlete does not
+      send your name, email address, raw account ID, workout history, measurements,
+      or pain and symptom reports in that request. The request uses
+      schema-constrained output and is sent with provider storage disabled.</li>
+</ul>
+<p>These providers process technical and account information under their own
+service terms and privacy obligations, and may do so outside Norway, including in
+the United States. Everlete has no advertising, analytics, crash-reporting, or
+attribution providers, and shares your information with no one else.</p>
+
+<h2>Retention and deletion</h2>
+<p>Cloud account data is retained until you delete the Everlete account. Local
+training data remains on the iPhone until you erase it in Everlete or delete the
+app.</p>
+<p>Deleting your Everlete account deletes the account itself and, with it, your
+cloud backup snapshot, your beta access record, and the server-side records of
+your AI plan-review requests. Those AI records hold the returned suggestion, the
+model name, request size, and token counts; they do not store the content you
+sent.</p>
+<p>Everlete keeps no separate copy of your data after that deletion. The service
+providers listed above may still hold ordinary technical logs for a limited period
+under their own retention policies, which Everlete does not control.</p>
+<p>Profile &rsaquo; Account and data lets you export a readable JSON copy, erase
+local training data, restore an eligible empty installation, or permanently delete
+the account and cloud backup. Account deletion separately asks whether to keep or
+erase the local training history. For Sign in with Apple beta accounts, Everlete
+also shows the manual Apple Account step needed to remove the app's Apple
+authorization, because the current beta does not retain an Apple refresh token for
+server-side revocation.</p>
+
+<h2>Feedback and data export</h2>
+<p>Beta feedback and data export stay under your control. Everlete does not
+collect them automatically. When you export your training data or share the beta
+feedback template, Everlete prepares the content on your iPhone and hands it to
+the standard iOS share sheet, where you choose the recipient and how much to
+include. Feedback you send through Apple's TestFlight app goes to Apple and then
+to Everlete under Apple's terms.</p>
+
+<h2>Your choices</h2>
+<p>Most measurements, recovery details, notes, pain reports, and AI plan-review
+requests are optional. You can edit or reject a proposed workout, substitute an
+exercise, skip optional effort feedback, correct logged sets without erasing their
+correction trail, export your data, sign out, or delete the account.</p>
+<p>Because Everlete is operated from Norway, testers in Norway and the wider EEA
+can ask for access to their information, correction of it, deletion of it, a
+portable copy, or restriction of its use, and can object to a particular use.
+Everlete's in-app export and delete controls already provide the fastest route to
+most of these. To make any other request, contact
+<a href="mailto:privacy@everlete.app">privacy@everlete.app</a>. Do not email
+passwords or authentication codes.</p>
+<p>If you believe a request has been handled badly, you can complain to the
+Norwegian Data Protection Authority, Datatilsynet.</p>
+
+<h2>Security and beta limits</h2>
+<p>Everlete uses platform authentication, private app storage, encrypted network
+connections, account-scoped database rules, and validated data contracts. No
+system can guarantee absolute security. Because this is a small invited beta,
+please report suspected unauthorized access promptly to
+<a href="mailto:privacy@everlete.app">privacy@everlete.app</a>.</p>
+<p>The invited beta is intended for adults. Do not use it to store information
+about a child.</p>
+
+<h2>Changes</h2>
+<p>This notice may change as the beta adds or removes data flows. Material changes
+will be dated here and communicated to active testers before they apply.</p>
+
+<footer>
+  <p>Privacy: <a href="mailto:privacy@everlete.app">privacy@everlete.app</a><br>
+  Support: <a href="/support">everlete.app/support</a><br>
+  Operator: Eivind Staalesen, Norway</p>
+</footer>
+</div>
+</body>
+</html>
